@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+@theme {
+  --color-ink-950: #14110d;
+  --color-ink-900: #1c1813;
+  --color-ink-800: #2a241c;
+  --color-sand-200: #e8dcc6;
+  --color-sand-400: #c9b08a;
+  --color-sand-600: #8c7a62;
+
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-spin-slow: spin 24s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
